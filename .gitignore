@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+data/
+uploads/
+.vercel/
+tmp-*
+*.log
+
+.vercel
+.env*

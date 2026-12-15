@@ -1,0 +1,10 @@
+.env
+.env.*
+.vercel/
+data/
+uploads/
+test/
+node_modules/
+tmp-*
+*.log
+README.md
