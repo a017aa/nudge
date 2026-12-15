@@ -47,8 +47,8 @@ export const config = {
   uploadMaxBytes: isVercel ? Math.min(uploadMaxBytes, 4 * 1024 * 1024) : uploadMaxBytes,
   seed: {
     onStart: process.env.SEED_ON_START !== 'false',
-    adminName: process.env.ADMIN_NAME || 'Aysel Rəhimova',
-    adminEmail: (process.env.ADMIN_EMAIL || 'admin@nudge.az').toLowerCase(),
-    adminPassword: process.env.ADMIN_PASSWORD || 'Admin123!'
+    adminName: process.env.ADMIN_NAME || 'Administrator',
+    adminEmail: (process.env.ADMIN_EMAIL || '').trim().toLowerCase(),
+    adminPassword: process.env.ADMIN_PASSWORD || ''
   }
 };

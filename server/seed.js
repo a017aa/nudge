@@ -41,6 +41,9 @@ export async function ensureSeed({ reset = false, quiet = false } = {}) {
     }
 
     if (!(await tx.get("SELECT id FROM users WHERE role = 'admin'"))) {
+      if (!config.seed.adminEmail || !config.seed.adminPassword) {
+        throw new Error('Set ADMIN_EMAIL and ADMIN_PASSWORD before seeding the first admin.');
+      }
       const hash = await bcrypt.hash(config.seed.adminPassword, 10);
       await tx.run(
         `INSERT INTO users (full_name, email, phone, password_hash, role, created_at, updated_at)
