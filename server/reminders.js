@@ -30,7 +30,6 @@ export function buildReminder(_fullName, locale) {
   return texts[normalizeLocale(locale)];
 }
 
-// Matches a Utility template with one body variable: {{1}} month and year.
 export function templateParameters() {
   const templateLocale = normalizeLocale(
     String(config.whatsappCloud.templateLanguage || 'en').split(/[-_]/)[0]

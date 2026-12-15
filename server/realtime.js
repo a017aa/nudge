@@ -27,7 +27,6 @@ export function openEventStream(req, res) {
     try {
       res.write(': keep-alive\n\n');
     } catch {
-      // The connection is closing.
     }
   }, 20_000);
   heartbeat.unref?.();

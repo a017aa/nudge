@@ -75,7 +75,6 @@ CREATE INDEX IF NOT EXISTS idx_users_plan ON users(plan_id);
 CREATE INDEX IF NOT EXISTS idx_payments_user ON payments(user_id);
 CREATE INDEX IF NOT EXISTS idx_payments_status ON payments(status);
 
--- Enforce 6 members per plan and 47 members total at the database layer.
 CREATE TRIGGER IF NOT EXISTS trg_plan_capacity_insert
 BEFORE INSERT ON users
 WHEN NEW.role = 'member'

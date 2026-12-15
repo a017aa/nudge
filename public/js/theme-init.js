@@ -11,6 +11,5 @@
       document.documentElement.lang = savedLanguage;
     }
   } catch {
-    // Local storage may be unavailable in privacy mode.
   }
 })();
